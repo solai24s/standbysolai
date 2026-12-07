@@ -44,5 +44,6 @@ Open the folder in Android Studio, or run `gradlew.bat assembleDebug`.
 
 ## Other apps by me
 
+- [ben](https://github.com/solai24s/ben): private Android web browser on Firefox's engine
 - [s24](https://github.com/solai24s/s24): riding dashboard (liquid-glass, 1.1)
 - [s24-effeciency-101](https://github.com/solai24s/s24-effeciency-101): riding dashboard 2.0 (dot-matrix, battery-first)
